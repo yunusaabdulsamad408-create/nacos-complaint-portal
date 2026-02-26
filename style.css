@@ -1,0 +1,118 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f0f2f5;
+}
+
+/* HERO SECTION */
+.hero {
+    background: #082567;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h1 {
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.btn-group {
+    margin-top: 20px;
+}
+
+.btn, .btn-outline {
+    padding: 12px 20px;
+    margin: 5px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.btn {
+    background: #ffffff;
+    color: #082567;
+}
+
+.btn-outline {
+    border: 2px solid #ffffff;
+    color: white;
+}
+
+/* ABOUT */
+.about {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.about h2 {
+    color: #082567;
+}
+
+/* TRACKING */
+.track-box {
+    max-width: 400px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+input {
+    width: 90%;
+    padding: 12px;
+    margin-bottom: 10px;
+}
+
+button {
+    padding: 12px 20px;
+    background: #082567;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #082567;
+    color: white;
+    margin-top: 40px;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 600px;
+  margin: 80px auto;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+h1 {
+  color: #0a3d62;
+}
+
+p {
+  color: #333;
+  line-height: 1.6;
+}
+
+.submit-btn {
+  display: inline-block;
+  padding: 15px 25px;
+  background: #0a3d62;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.submit-btn:hover {
+  background: #07406b;
+}
